@@ -14,10 +14,11 @@
 *  Github Code : 서로간의 소스코드를 Github을 통해서 공유하며 서로간의 도움이 될 수 있도록 합니다.
 *  Google Groups : google, kakao talk등 사용, 주요 소통은 Github를 통해서 하겠습니다.
 *  Github Wiki의 Markdown방식이 다소 생소하신 분들은 아래 Markdown Cheatsheet링크를 참조해 주세요.
+*  Commit : Github Issues 번호 확인 후 (#Issues번호)를 붙여서 Commit 해 주세요. 
 
 # **개발환경**
-* Back-end/Server :python2.7
-* Front-end : Python 2.7
+* Back-end/Server : C++
+* Front-end : C++
 
 # ****개발 가이드 라인 문서****
 * Guide Table구성 
